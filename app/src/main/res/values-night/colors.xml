@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Dark Theme Surface & Text -->
+    <color name="embun_bg_primary">#1F1815</color>
+    <color name="embun_bg_secondary">#2A211D</color>
+    <color name="embun_bg_elevated">#352B26</color>
+    <color name="embun_text_primary">#F5E6DC</color>
+    <color name="embun_text_secondary">#B59E91</color>
+    <color name="embun_text_tertiary">#7A6B66</color>
+    <color name="embun_accent_primary">#F0A487</color>
+    <color name="embun_accent_secondary">#E8896A</color>
+    <color name="embun_accent_muted">#3D2C25</color>
+    <color name="embun_divider">#3A2E29</color>
+    <color name="embun_error">#E8896A</color>
+
+    <!-- Mood palette dark -->
+    <color name="mood_senang">#F4B89D</color>
+    <color name="mood_tenang">#E8B89A</color>
+    <color name="mood_biasa">#A89685</color>
+    <color name="mood_lelah">#B89AA0</color>
+    <color name="mood_cemas">#A892B5</color>
+    <color name="mood_sedih">#88A0B5</color>
+    <color name="mood_marah">#D89180</color>
+</resources>

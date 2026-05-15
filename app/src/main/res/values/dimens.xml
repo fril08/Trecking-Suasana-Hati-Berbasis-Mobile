@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 8dp grid spacing -->
+    <dimen name="space_xs">4dp</dimen>
+    <dimen name="space_sm">8dp</dimen>
+    <dimen name="space_md">16dp</dimen>
+    <dimen name="space_lg">24dp</dimen>
+    <dimen name="space_xl">32dp</dimen>
+    <dimen name="space_2xl">48dp</dimen>
+
+    <!-- Layout padding standards -->
+    <dimen name="screen_padding_horizontal">24dp</dimen>
+    <dimen name="screen_padding_vertical">24dp</dimen>
+    <dimen name="card_padding">20dp</dimen>
+    <dimen name="card_margin_vertical">12dp</dimen>
+
+    <!-- Corner radius tokens -->
+    <dimen name="radius_sm">8dp</dimen>
+    <dimen name="radius_md">16dp</dimen>
+    <dimen name="radius_lg">24dp</dimen>
+    <dimen name="radius_xl">32dp</dimen>
+    <dimen name="radius_pill">999dp</dimen>
+
+    <!-- Elevation tokens -->
+    <dimen name="elevation_sm">2dp</dimen>
+    <dimen name="elevation_md">4dp</dimen>
+    <dimen name="elevation_lg">8dp</dimen>
+
+    <!-- Component sizes -->
+    <dimen name="mood_chip_size">72dp</dimen>
+    <dimen name="mood_icon_size">32dp</dimen>
+    <dimen name="mood_dot_size">12dp</dimen>
+    <dimen name="bottom_nav_height">64dp</dimen>
+    <dimen name="fab_height">56dp</dimen>
+    <dimen name="calendar_cell_size">40dp</dimen>
+    <dimen name="icon_default">24dp</dimen>
+    <dimen name="icon_inline">20dp</dimen>
+</resources>

@@ -1,0 +1,109 @@
+<resources>
+    <string name="app_name">Embun</string>
+    <string name="tagline">Sebuah jeda kecil di akhir hari.</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_hari">Hari</string>
+    <string name="nav_kalender">Kalender</string>
+    <string name="nav_statistik">Statistik</string>
+    <string name="nav_pengaturan">Pengaturan</string>
+
+    <!-- Mood labels -->
+    <string name="mood_senang">Senang</string>
+    <string name="mood_tenang">Tenang</string>
+    <string name="mood_biasa">Biasa</string>
+    <string name="mood_lelah">Lelah</string>
+    <string name="mood_cemas">Cemas</string>
+    <string name="mood_sedih">Sedih</string>
+    <string name="mood_marah">Marah</string>
+
+    <!-- Beranda -->
+    <string name="beranda_title">Embun</string>
+    <string name="beranda_search">Cari catatan</string>
+    <string name="beranda_empty_title">Mulai hari ini.</string>
+    <string name="beranda_empty_subtitle">Catatan pertamamu menunggu.</string>
+    <string name="beranda_fab_catat">Catat</string>
+
+    <!-- Entry Editor -->
+    <string name="editor_hari_ini">Hari ini, %1$s</string>
+    <string name="editor_section_mood">Bagaimana hari ini?</string>
+    <string name="editor_section_reflection">Catat sedikit</string>
+    <string name="editor_section_tag">Tag</string>
+    <string name="editor_reflection_hint">Tuliskan harimu, sepanjang yang dibutuhkan.</string>
+    <string name="editor_tag_hint">Tambah tag</string>
+    <string name="editor_save">Simpan</string>
+    <string name="editor_saving">Menyimpan…</string>
+    <string name="editor_discard_title">Catatan belum disimpan</string>
+    <string name="editor_discard_message">Tutup tanpa menyimpan?</string>
+    <string name="editor_discard_confirm">Tutup saja</string>
+    <string name="editor_discard_cancel">Lanjut menulis</string>
+
+    <!-- Detail -->
+    <string name="detail_edit">Edit</string>
+    <string name="detail_delete">Hapus</string>
+    <string name="detail_no_reflection">(tanpa kata)</string>
+    <string name="detail_delete_title">Hapus catatan ini?</string>
+    <string name="detail_delete_message">Tindakan ini tidak dapat dibatalkan.</string>
+    <string name="detail_delete_confirm">Hapus</string>
+    <string name="detail_delete_cancel">Batal</string>
+
+    <!-- Kalender -->
+    <string name="calendar_prev_month">Bulan sebelumnya</string>
+    <string name="calendar_next_month">Bulan berikutnya</string>
+    <string name="day_short_mon">Sen</string>
+    <string name="day_short_tue">Sel</string>
+    <string name="day_short_wed">Rab</string>
+    <string name="day_short_thu">Kam</string>
+    <string name="day_short_fri">Jum</string>
+    <string name="day_short_sat">Sab</string>
+    <string name="day_short_sun">Min</string>
+
+    <!-- Statistik -->
+    <string name="stats_title">Statistik</string>
+    <string name="stats_dominant_mood">Mood paling sering</string>
+    <string name="stats_distribution">Distribusi</string>
+    <string name="stats_total_entries">Catatan bulan ini</string>
+    <string name="stats_empty">Belum ada catatan bulan ini.</string>
+
+    <!-- Pencarian -->
+    <string name="search_hint">Cari kata di refleksi</string>
+    <string name="search_empty">Tidak ada catatan yang cocok.</string>
+    <string name="search_filter_all_moods">Semua mood</string>
+
+    <!-- Pengaturan -->
+    <string name="settings_section_appearance">Tampilan</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_light">Terang</string>
+    <string name="settings_theme_dark">Gelap</string>
+    <string name="settings_theme_system">Ikut sistem</string>
+    <string name="settings_section_data">Data</string>
+    <string name="settings_delete_all">Hapus semua data</string>
+    <string name="settings_delete_all_confirm_1_title">Yakin hapus semua entri?</string>
+    <string name="settings_delete_all_confirm_1_message">Tindakan ini tidak dapat dibatalkan.</string>
+    <string name="settings_delete_all_confirm_1_yes">Ya, hapus</string>
+    <string name="settings_delete_all_confirm_2_title">Sekali lagi</string>
+    <string name="settings_delete_all_confirm_2_message">Semua entri akan hilang permanen.</string>
+    <string name="settings_delete_all_confirm_2_yes">Hapus permanen</string>
+    <string name="settings_cancel">Batal</string>
+    <string name="settings_section_about">Tentang</string>
+    <string name="settings_version">Versi</string>
+    <string name="settings_credit">Dibuat dengan hati di petang hari.</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">Lewati</string>
+    <string name="onboarding_next">Lanjut</string>
+    <string name="onboarding_start">Mulai</string>
+    <string name="onboarding_1_title">Selamat datang di Embun.</string>
+    <string name="onboarding_1_subtitle">Sebuah jeda kecil di akhir hari.</string>
+    <string name="onboarding_2_title">Singkat.</string>
+    <string name="onboarding_2_subtitle">Jeda satu menit di akhir hari.</string>
+    <string name="onboarding_3_title">Mulai catat hari ini.</string>
+    <string name="onboarding_3_subtitle">Tidak ada akun. Tidak ada paksaan.</string>
+
+    <!-- Generic -->
+    <string name="back">Kembali</string>
+    <string name="dismiss">Tutup</string>
+
+    <!-- Errors / hints -->
+    <string name="hint_tag_no_space">Tag tanpa spasi</string>
+</resources>
