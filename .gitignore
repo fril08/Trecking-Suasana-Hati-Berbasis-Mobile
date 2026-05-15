@@ -1,0 +1,40 @@
+# Gradle build outputs
+/build/
+/app/build/
+/captures/
+.gradle/
+.cxx/
+.externalNativeBuild
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/gradle.xml
+.idea/assetWizardSettings.xml
+.idea/dictionaries
+.idea/libraries
+.idea/caches
+.idea/modules.xml
+.idea/navEditor.xml
+
+# Local config (machine-specific SDK paths)
+local.properties
+
+# Build artifacts
+*.apk
+*.aab
+
+# Logs and crash reports
+*.log
+*.hprof
+
+# Misc OS-generated
+.DS_Store
+Thumbs.db
+
+# Keystore (never commit signing keys)
+*.jks
+*.keystore
+keystore.properties
