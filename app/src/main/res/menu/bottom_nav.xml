@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/dest_timeline"
+        android:icon="@drawable/ic_nav_hari"
+        android:title="@string/nav_hari" />
+
+    <item
+        android:id="@+id/dest_calendar"
+        android:icon="@drawable/ic_nav_kalender"
+        android:title="@string/nav_kalender" />
+
+    <item
+        android:id="@+id/dest_stats"
+        android:icon="@drawable/ic_nav_statistik"
+        android:title="@string/nav_statistik" />
+
+    <item
+        android:id="@+id/dest_settings"
+        android:icon="@drawable/ic_nav_pengaturan"
+        android:title="@string/nav_pengaturan" />
+
+</menu>

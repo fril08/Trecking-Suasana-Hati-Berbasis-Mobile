@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lingkaran solid; warna di-set via tint atau backgroundTint dari kode. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="@color/embun_text_tertiary" />
+    <size
+        android:width="12dp"
+        android:height="12dp" />
+</shape>

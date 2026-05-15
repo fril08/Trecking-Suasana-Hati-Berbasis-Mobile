@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/card_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/card_margin_vertical"
+    app:cardBackgroundColor="@color/embun_bg_secondary"
+    app:cardCornerRadius="@dimen/radius_md"
+    app:cardElevation="@dimen/elevation_sm"
+    app:contentPadding="@dimen/card_padding"
+    app:rippleColor="@color/embun_accent_muted">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <View
+                android:id="@+id/v_mood_dot"
+                android:layout_width="@dimen/mood_dot_size"
+                android:layout_height="@dimen/mood_dot_size"
+                android:background="@drawable/bg_mood_dot" />
+
+            <TextView
+                android:id="@+id/tv_date"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_sm"
+                android:layout_weight="1"
+                android:textAppearance="@style/TextAppearance.Embun.Subtitle"
+                tools:text="Rabu, 14 Mei 2026" />
+
+            <TextView
+                android:id="@+id/tv_mood_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAppearance="@style/TextAppearance.Embun.Caption"
+                tools:text="lelah" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_preview"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_sm"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textAppearance="@style/TextAppearance.Embun.BodySmall"
+            android:textStyle="italic"
+            android:textColor="@color/embun_text_secondary"
+            tools:text="Hari ini ngerjain ZDIS sampai jam 2 pagi, tapi puas karena auth-nya..." />
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/chip_group_tags"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_sm"
+            app:chipSpacingHorizontal="@dimen/space_xs"
+            app:chipSpacingVertical="@dimen/space_xs"
+            app:singleLine="false" />
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_main"
+    app:startDestination="@id/dest_timeline">
+
+    <fragment
+        android:id="@+id/dest_timeline"
+        android:name="com.example.embun.ui.timeline.TimelineFragment"
+        android:label="@string/nav_hari" />
+
+    <fragment
+        android:id="@+id/dest_calendar"
+        android:name="com.example.embun.ui.calendar.CalendarFragment"
+        android:label="@string/nav_kalender" />
+
+    <fragment
+        android:id="@+id/dest_stats"
+        android:name="com.example.embun.ui.stats.StatsFragment"
+        android:label="@string/nav_statistik" />
+
+    <fragment
+        android:id="@+id/dest_settings"
+        android:name="com.example.embun.ui.settings.SettingsFragment"
+        android:label="@string/nav_pengaturan" />
+
+</navigation>

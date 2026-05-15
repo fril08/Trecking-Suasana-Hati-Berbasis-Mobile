@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="@dimen/screen_padding_horizontal"
+        android:paddingVertical="@dimen/space_lg">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/nav_pengaturan"
+            android:textAppearance="@style/TextAppearance.Embun.Headline" />
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/space_xl" />
+
+        <!-- Section: Tampilan -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/settings_section_appearance"
+            android:textAppearance="@style/TextAppearance.Embun.Caption"
+            android:textAllCaps="false" />
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/space_sm" />
+
+        <LinearLayout
+            android:id="@+id/row_theme"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:minHeight="56dp"
+            android:orientation="horizontal"
+            android:paddingHorizontal="@dimen/space_xs">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/settings_theme"
+                android:textAppearance="@style/TextAppearance.Embun.BodyLarge" />
+
+            <TextView
+                android:id="@+id/tv_theme_value"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAppearance="@style/TextAppearance.Embun.BodyMedium"
+                android:textColor="@color/embun_text_secondary"
+                tools:text="Ikut sistem"
+                xmlns:tools="http://schemas.android.com/tools" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/embun_divider" />
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/space_xl" />
+
+        <!-- Section: Data -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/settings_section_data"
+            android:textAppearance="@style/TextAppearance.Embun.Caption"
+            android:textAllCaps="false" />
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/space_sm" />
+
+        <LinearLayout
+            android:id="@+id/row_delete_all"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:minHeight="56dp"
+            android:orientation="horizontal"
+            android:paddingHorizontal="@dimen/space_xs">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/settings_delete_all"
+                android:textAppearance="@style/TextAppearance.Embun.BodyLarge"
+                android:textColor="@color/embun_error" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/embun_divider" />
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/space_xl" />
+
+        <!-- Section: Tentang -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/settings_section_about"
+            android:textAppearance="@style/TextAppearance.Embun.Caption"
+            android:textAllCaps="false" />
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/space_sm" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:minHeight="56dp"
+            android:orientation="horizontal"
+            android:paddingHorizontal="@dimen/space_xs">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/settings_version"
+                android:textAppearance="@style/TextAppearance.Embun.BodyLarge" />
+
+            <TextView
+                android:id="@+id/tv_version"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAppearance="@style/TextAppearance.Embun.BodyMedium"
+                android:textColor="@color/embun_text_secondary"
+                tools:text="0.1.0"
+                xmlns:tools="http://schemas.android.com/tools" />
+        </LinearLayout>
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/space_lg" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="@string/settings_credit"
+            android:textAppearance="@style/TextAppearance.Embun.Caption"
+            android:textColor="@color/embun_text_tertiary"
+            android:textStyle="italic" />
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/space_xl" />
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Placeholder layout for Kalender, Statistik, Pengaturan tabs.
+     Akan diganti masing-masing di Fase 5 & Fase 6. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground">
+
+    <TextView
+        android:id="@+id/tv_placeholder"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:textAppearance="@style/TextAppearance.Embun.BodyMedium"
+        android:textColor="@color/embun_text_secondary"
+        android:textStyle="italic"
+        tools:text="Belum tersedia"
+        xmlns:tools="http://schemas.android.com/tools" />
+
+</FrameLayout>

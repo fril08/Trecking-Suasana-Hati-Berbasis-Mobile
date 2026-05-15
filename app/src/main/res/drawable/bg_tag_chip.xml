@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <corners android:radius="@dimen/radius_pill" />
+    <solid android:color="@color/embun_accent_muted" />
+    <padding
+        android:left="@dimen/space_md"
+        android:right="@dimen/space_md"
+        android:top="@dimen/space_xs"
+        android:bottom="@dimen/space_xs" />
+</shape>
