@@ -38,3 +38,6 @@ Thumbs.db
 *.jks
 *.keystore
 keystore.properties
+
+# Claude Code session state (assistant working files)
+.claude/

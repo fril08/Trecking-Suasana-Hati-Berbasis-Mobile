@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Activity baru masuk: slide kecil dari kanan + fade halus. -->
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:interpolator="@android:interpolator/decelerate_cubic"
+    android:shareInterpolator="true">
+
+    <translate
+        android:duration="350"
+        android:fromXDelta="8%"
+        android:toXDelta="0" />
+
+    <alpha
+        android:duration="350"
+        android:fromAlpha="0.0"
+        android:toAlpha="1.0" />
+</set>

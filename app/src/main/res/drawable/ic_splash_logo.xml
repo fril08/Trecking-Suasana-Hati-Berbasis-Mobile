@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Splash logo Embun — tetes embun dalam viewport 120x120 (memenuhi sebagian besar
+  area splash screen yang dialokasikan oleh androidx.core.splashscreen).
+  Diisi solid coral agar terbaca dengan jelas di atas bg_primary cream/warm-dark.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120"
+    android:tint="@color/embun_accent_primary">
+
+    <!-- Body tetes embun -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M60,18 C60,18 32,52 32,76 A28,28 0 0,0 88,76 C88,52 60,18 60,18 Z" />
+
+    <!-- Cutout highlight (memberi kesan dimensi tanpa pakai gradient yang berat) -->
+    <path
+        android:fillColor="#22000000"
+        android:pathData="M45,68 Q45,82 56,87 L60,84 Q49,80 49,68 Z" />
+</vector>
