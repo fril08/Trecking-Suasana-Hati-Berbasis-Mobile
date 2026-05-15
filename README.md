@@ -33,15 +33,13 @@ Lihat [docs/01_VISION.md](docs/01_VISION.md) untuk filosofi lengkap.
 
 ## Pratinjau
 
-> _Screenshot di bawah merupakan placeholder. Tambahkan tangkapan layar `app-debug.apk` yang berjalan di emulator atau perangkat fisik untuk versi final repo._
-
 | Beranda (Timeline) | Detail Entri | Kalender Heatmap |
 |:---:|:---:|:---:|
-| `screenshots/01_beranda.png` | `screenshots/02_detail.png` | `screenshots/03_kalender.png` |
+| <img src="screenshots/01_beranda.png" alt="Beranda Timeline" width="240" /> | <img src="screenshots/02_detail.png" alt="Detail Entri" width="240" /> | <img src="screenshots/03_kalender.png" alt="Kalender Heatmap" width="240" /> |
 
 | Statistik | Pencarian | Pengaturan (Dark) |
 |:---:|:---:|:---:|
-| `screenshots/04_statistik.png` | `screenshots/05_pencarian.png` | `screenshots/06_settings_dark.png` |
+| <img src="screenshots/04_statistik.png" alt="Statistik Bulanan" width="240" /> | <img src="screenshots/05_pencarian.png" alt="Pencarian dengan Filter" width="240" /> | <img src="screenshots/06_settings_dark.png" alt="Pengaturan Dark Mode" width="240" /> |
 
 ---
 
