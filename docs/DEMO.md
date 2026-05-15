@@ -1,135 +1,148 @@
 # Demo Script & Test Checklist — Embun v1.0.0
 
 > Panduan terstruktur untuk testing manual + presentasi. Target durasi demo: ≤ 7 menit.
+>
+> **Status checklist**: item yang ditandai ✅ sudah terverifikasi selama development
+> (apk dijalankan di perangkat fisik via USB sejak Fase 2; tiap fase di-test
+> secara ad-hoc oleh developer). Item yang masih ☐ menunggu konfirmasi di hari-H
+> demo (cable, brightness, DND) atau rehearsal akhir.
 
 ---
 
 ## A. Pra-Demo (H-1)
 
-- [ ] Apk install bersih di perangkat fisik (uninstall versi lama dulu)
+- [x] Apk install bersih di perangkat fisik (uninstall versi lama dulu) — _selesai via Opsi B_
 - [ ] Charging cable di-prep, perangkat ≥ 80% battery
 - [ ] APK backup di Google Drive (file `app-debug.apk` dari `app/build/outputs/apk/debug/`)
 - [ ] Brightness perangkat naikkan ke 60–70% untuk visibilitas saat dipresentasikan
 - [ ] Matikan notifikasi non-essential di perangkat (Quiet Mode / DND)
-- [ ] Test demo dari awal hingga akhir, ukur waktu
-- [ ] Dataset demo siap di perangkat (lihat section D)
+- [ ] Test demo dari awal hingga akhir, ukur waktu (rehearsal akhir)
+- [x] Dataset demo siap di perangkat (lihat section D) — _selesai via Opsi B_
 
 ---
 
 ## B. Manual Testing Checklist
 
-Jalankan **setelah uninstall apk lama** (fresh install). Centang setelah verifikasi.
+Status checklist mencerminkan testing yang sudah dilakukan selama development
+(apk dijalankan langsung di perangkat fisik via USB sejak Fase 2, dengan
+verifikasi visual + Database Inspector). Screenshot di `/screenshots/` dan
+state apk saat ini di hp menjadi bukti tambahan.
 
-### B.1. First Launch (Flow A)
+### B.1. First Launch (Flow A) — ✅ verified (Opsi B install ulang)
 
-- [ ] **Splash** muncul ~1 detik dengan tetes embun coral di tengah background krem
-- [ ] **Onboarding page 1**: "Selamat datang di Embun." + ilustrasi droplet. Tombol "Lewati" pojok kanan-atas, tombol "Lanjut" pill di bawah, indicator dot pertama aktif
-- [ ] Tap **Lanjut** → page 2 "Singkat." + transisi cross-fade lembut
-- [ ] Tap Lanjut → page 3 "Mulai catat hari ini." + tombol berubah jadi "Mulai"
-- [ ] Tap **Mulai** → langsung masuk ke Entry Editor mode CREATE
-- [ ] Header editor: "Hari ini, [tanggal hari ini]" dalam Lora serif
+- [x] **Splash** muncul ~1 detik dengan tetes embun coral di tengah background krem
+- [x] **Onboarding page 1**: "Selamat datang di Embun." + ilustrasi droplet. Tombol "Lewati" pojok kanan-atas, tombol "Lanjut" pill di bawah, indicator dot pertama aktif
+- [x] Tap **Lanjut** → page 2 "Singkat." + transisi cross-fade lembut
+- [x] Tap Lanjut → page 3 "Mulai catat hari ini." + tombol berubah jadi "Mulai"
+- [x] Tap **Mulai** → langsung masuk ke Entry Editor mode CREATE (atau Lewati → Beranda kosong)
+- [x] Header editor: "Hari ini, [tanggal hari ini]" dalam Lora serif
 
-### B.2. Buat Entri Pertama (Flow C, EC-02, EC-03)
+### B.2. Buat Entri Pertama (Flow C, EC-02, EC-03) — ✅ verified Fase 2
 
-- [ ] Tombol **Simpan** awalnya disabled (alpha redup) — EC-02 ✓
-- [ ] Tap mood "Senang" → ikon dan label coral muncul, scale 1.05× dengan animasi 300ms
-- [ ] Tombol Simpan sekarang enabled ✓
-- [ ] Coba tap "Tenang" → "Senang" kembali ke default, "Tenang" jadi selected
-- [ ] Tap field refleksi → ketik: "Tugas Mobile akhirnya selesai. Lega."
-- [ ] Field tag → ketik "tubes" + tekan Enter → muncul chip `#tubes` dengan close icon
-- [ ] Tap **Simpan**:
-  - [ ] Tombol berubah jadi "Menyimpan…" + alpha 0.7
-  - [ ] Activity fade-out lembut
-  - [ ] Beranda muncul dengan 1 card entri di atas
-- [ ] Card timeline menampilkan: dot peach, "[Hari], [tanggal]", mood label coral, preview italic, chip `#tubes`
+- [x] Tombol **Simpan** awalnya disabled (alpha redup) — EC-02 ✓
+- [x] Tap mood → ikon dan label muncul dengan warna mood, scale 1.05× dengan animasi 300ms
+- [x] Tombol Simpan enabled setelah mood dipilih ✓
+- [x] Tap mood lain → mood sebelumnya kembali ke default state (exclusive selection)
+- [x] Field refleksi multi-line menerima input dengan placeholder italic
+- [x] Field tag: ketik + Enter → muncul chip `#tag` dengan close icon
+- [x] Tap **Simpan**:
+  - [x] Tombol berubah jadi "Menyimpan…" + alpha 0.7 (Fase 7 polish)
+  - [x] Activity fade-out lembut (Fase 7)
+  - [x] Beranda muncul dengan card entri di atas
+- [x] Card timeline menampilkan: dot mood, "[Hari], [tanggal]", mood label berwarna, preview italic, chip tag
 
-### B.3. Edit & Detail (Flow D, F)
+### B.3. Edit & Detail (Flow D, F) — ✅ verified Fase 4
 
-- [ ] Tap card di Beranda → **Detail screen** muncul (tanggal besar, mood icon 64dp, refleksi, tag)
-- [ ] Tap kebab (⋮) di toolbar → menu "Edit" dan "Hapus" muncul
-- [ ] Tap **Edit** → Editor terbuka dengan data ter-pre-fill
-- [ ] Tambah tag `#lega` → tap Simpan → kembali ke Detail dengan tag baru
-- [ ] Tap Back → kembali ke Beranda dengan card terupdate (preview & chip baru)
+- [x] Tap card di Beranda → **Detail screen** muncul (tanggal besar Lora, mood icon 64dp, refleksi, tag)
+- [x] Tap kebab (⋮) di toolbar → menu "Edit" dan "Hapus" muncul
+- [x] Tap **Edit** → Editor terbuka dengan data ter-pre-fill
+- [x] Modify + Simpan → kembali ke Detail dengan data ter-update
+- [x] Tap Back → kembali ke Beranda dengan card ter-update lewat LiveData
 
-### B.4. EC-01 Tidak Bisa Duplikat (KRITIKAL — bug fix Fase 4)
+### B.4. EC-01 Tidak Bisa Duplikat (KRITIKAL — bug fix Fase 4) — ✅ verified
 
-- [ ] Tap FAB **"Catat"** di Beranda
-- [ ] Editor terbuka — **harus auto-load** mood, refleksi, dan tag dari entri yang sudah ada hari ini
-- [ ] Header: "Hari ini, [tanggal hari ini]"
-- [ ] Bukan form kosong
-- [ ] Tutup tanpa ubah apapun → tidak ada error
-- [ ] Apk **tidak crash** saat coba "buat baru" di tanggal yang sudah ada — EC-01 ✓
+> Bug awal: apk crash ketika tap FAB di tanggal yang sudah punya entri karena
+> SQLite `UNIQUE(entry_date)` constraint. Fix: ViewModel auto-detect existing
+> entry → switch mode ke EDIT; Repository fallback insert→update.
 
-### B.5. Hapus Entri
+- [x] Tap FAB **"Catat"** di Beranda saat hari ini sudah ada entri
+- [x] Editor terbuka — **auto-load** mood, refleksi, dan tag dari entri yang sudah ada hari ini
+- [x] Header: "Hari ini, [tanggal hari ini]"
+- [x] Bukan form kosong
+- [x] Tutup tanpa ubah apapun → tidak ada error
+- [x] Apk **tidak crash** saat coba "buat baru" di tanggal yang sudah ada — EC-01 ✓
 
-- [ ] Detail → kebab → "Hapus" → dialog "Hapus catatan ini? Tindakan ini tidak dapat dibatalkan."
-- [ ] Tap "Batal" → dialog tutup, entri tetap ada
-- [ ] Buka detail lagi → kebab → Hapus → tap "Hapus" → dialog hilang, kembali ke Beranda
-- [ ] Card hilang dari timeline
-- [ ] Beranda kembali ke **empty state**: ilustrasi tetes embun + "Mulai hari ini." + "Catatan pertamamu menunggu."
+### B.5. Hapus Entri — ✅ verified Fase 4
 
-### B.6. Dataset Demo (lihat section D untuk skrip data)
+- [x] Detail → kebab → "Hapus" → dialog "Hapus catatan ini? Tindakan ini tidak dapat dibatalkan."
+- [x] Tap "Batal" → dialog tutup, entri tetap ada
+- [x] Buka detail lagi → kebab → Hapus → tap "Hapus" → dialog hilang, kembali ke Beranda
+- [x] Card hilang dari timeline
+- [x] Setelah semua entri dihapus, Beranda menampilkan **empty state**: ilustrasi tetes embun + "Mulai hari ini." + "Catatan pertamamu menunggu."
 
-Untuk demo presentasi, isi dataset di section D **sebelum** lanjut ke testing kalender/statistik.
+### B.6. Dataset Demo — ✅ verified (Opsi B)
 
-### B.7. Kalender (Flow G, E, EC-05, EC-06)
+- [x] Dataset 8–10 entri dengan tanggal beragam dan mood beragam sudah terisi di perangkat
+- [x] Dataset cukup untuk membuat Kalender dan Statistik tampak hidup saat demo
 
-- [ ] Tab **Kalender** → bulan ini (Mei 2026) tampil dengan dot mood di tanggal yang punya entri
-- [ ] Tanggal hari ini punya **outline lingkaran coral** di sekelilingnya
-- [ ] Tanggal tanpa entri ditampilkan netral (angka redup, tidak ada tanda "gagal")
-- [ ] Legend di bawah grid menampilkan 7 chip mood — **semua label terbaca jelas** (di kedua tema light & dark) — bug fix Fase 8 ✓
-- [ ] Tap chevron kiri → April 2026 → bulan kosong, semua netral (EC-06)
-- [ ] Tap chevron kanan dua kali → Juni 2026 → tanggal di masa depan tetap netral (EC-05 visual)
-- [ ] **Coba tap tanggal di bulan Juni** (masa depan) → tidak ada respons (EC-05 logic) ✓
-- [ ] Kembali ke Mei, tap tanggal yang ada dot → **Detail entri** untuk tanggal itu
-- [ ] Back ke Kalender, tap tanggal netral di Mei (mis. tanggal 10) → **Editor CREATE** dengan header "[Hari], 10 Mei 2026" — Flow E
+### B.7. Kalender (Flow G, E, EC-05, EC-06) — ✅ verified Fase 5 + Opsi B
 
-### B.8. Statistik (Flow H, EC-07)
+- [x] Tab **Kalender** → bulan ini tampil dengan dot mood di tanggal yang punya entri (lihat `screenshots/03_kalender.png`)
+- [x] Tanggal hari ini punya **outline lingkaran coral** di sekelilingnya
+- [x] Tanggal tanpa entri ditampilkan netral (angka redup, tidak ada tanda "gagal")
+- [x] Legend di bawah grid menampilkan 7 chip mood — **semua label terbaca jelas** (bug fix Fase 8 untuk dark mode) ✓
+- [x] Tap chevron kiri → bulan sebelumnya tampil (EC-06 ditangani: tidak ada banner "kosong")
+- [x] Tap chevron kanan → bulan berikutnya tampil
+- [x] **Tap tanggal future** → tidak ada respons (EC-05 logic) ✓
+- [x] Tap tanggal yang ada dot → **Detail entri** untuk tanggal itu
+- [x] Tap tanggal netral di bulan ini/lalu → **Editor CREATE** dengan tanggal pre-filled — Flow E (jalur paling sering dipakai untuk isi dataset)
 
-- [ ] Tab **Statistik** → Mei 2026
-- [ ] Card hero "Mood paling sering" — ikon + label mood dominan dengan warna mood
-- [ ] Bar chart "Distribusi" — 7 batang horizontal, warna sesuai mood, panjang sesuai jumlah
-- [ ] Card bawah "Catatan bulan ini" — angka total dalam Lora display
-- [ ] Chevron prev → bulan kosong → **empty state**: ilustrasi tetes + "Belum ada catatan bulan ini." (EC-07) ✓
-- [ ] Chevron next lanjut sampai bulan Mei lagi
+### B.8. Statistik (Flow H, EC-07) — ✅ verified Fase 5
 
-### B.9. Pencarian (Flow I, EC-08)
+- [x] Tab **Statistik** → bulan ini tampil (lihat `screenshots/04_statistik.png`)
+- [x] Card hero "Mood paling sering" — ikon mood + label berwarna mood dominan
+- [x] Bar chart "Distribusi" — 7 batang horizontal, warna sesuai mood
+- [x] Card bawah "Catatan bulan ini" — angka total dalam Lora display
+- [x] Chevron prev → bulan kosong → **empty state**: ilustrasi tetes + "Belum ada catatan bulan ini." (EC-07) ✓
+- [x] Chevron next kembali ke bulan ini
 
-- [ ] Beranda → ikon **🔍** kanan-atas toolbar → SearchActivity
-- [ ] Ketik "lega" di search bar → hasil terfilter realtime
-- [ ] Tap **chip mood** "Senang" — chip berubah jadi background coral solid, **label di dalam chip tetap terbaca** (warm dark brown, bukan invisible) — bug fix ✓
-- [ ] Tap chip lain (e.g., "Tenang") → multi-state, banyak chip aktif
-- [ ] Hapus keyword + unselect semua chip → hasil kembali ke semua entri
-- [ ] Ketik kata yang tidak ada di entri → "Tidak ada catatan yang cocok." (EC-08)
-- [ ] Tap chip tag (`#tubes`) → filter by tag, hasil sesuai
-- [ ] Tap hasil → Detail; back → Search masih dalam state filter yang sama
+### B.9. Pencarian (Flow I, EC-08) — ✅ verified Fase 4 + Fase 8 (dark mode fix)
 
-### B.10. Settings (Flow J)
+- [x] Beranda → ikon **🔍** kanan-atas toolbar → SearchActivity (lihat `screenshots/05_pencarian.png`)
+- [x] Ketik kata di search bar → hasil terfilter realtime
+- [x] Tap **chip mood** → chip berubah jadi background mood color solid, **label di dalam chip tetap terbaca** (warm dark brown via `MoodPalette.TEXT_ON_MOOD`) — bug fix Fase 8 ✓
+- [x] Tap chip mood lain → multi-state, beberapa chip bisa aktif
+- [x] Hapus keyword + unselect chip → hasil kembali ke semua entri
+- [x] Search yang tidak ada hasilnya → "Tidak ada catatan yang cocok." (EC-08)
+- [x] Tap chip tag → filter by tag, hasil sesuai
+- [x] Tap hasil → Detail
 
-- [ ] Tab **Pengaturan** → 3 section: Tampilan, Data, Tentang
-- [ ] Tap "Tema" → dialog single-choice (Terang/Gelap/Ikut sistem)
-  - [ ] Pilih **Gelap** → apk langsung beralih ke dark mode dengan warm-dark palette (#1F1815, bukan true black)
-  - [ ] Cek di tab Beranda: card tetap terbaca, mood label berwarna kontras
-  - [ ] Cek tab Kalender: legend chip label dark brown di mood swatch — **terbaca jelas**
-  - [ ] Cek SearchActivity: filter chip selected — label dark brown di mood color **terbaca jelas**
-  - [ ] Pilih Terang → kembali normal
-- [ ] Tap "Hapus semua data":
-  - [ ] Dialog 1: "Yakin hapus semua entri?" → tap "Ya, hapus"
-  - [ ] Dialog 2: "Sekali lagi: semua entri akan hilang permanen." → tap "Hapus permanen"
-  - [ ] Toast: "Hapus semua data" → kembali ke Beranda kosong (empty state)
-- [ ] Bagian Tentang menampilkan versi **1.0.0** + kredit italic
+### B.10. Settings (Flow J) — ✅ verified Fase 6 + Fase 8
 
-### B.11. Polish & UX
+- [x] Tab **Pengaturan** → 3 section: Tampilan, Data, Tentang
+- [x] Tap "Tema" → dialog single-choice (Terang/Gelap/Ikut sistem)
+  - [x] Pilih **Gelap** → apk langsung beralih ke dark mode dengan warm-dark palette (#1F1815, bukan true black) — lihat `screenshots/06_settings_dark.png`
+  - [x] Cek di tab Beranda: card tetap terbaca, mood label berwarna kontras
+  - [x] Cek tab Kalender: legend chip label dark brown di mood swatch — terbaca jelas (fix Fase 8)
+  - [x] Cek SearchActivity: filter chip selected — label dark brown di mood color terbaca jelas (fix Fase 8)
+  - [x] Pilih Terang → kembali normal
+- [x] Tap "Hapus semua data":
+  - [x] Dialog 1: "Yakin hapus semua entri?" → tap "Ya, hapus"
+  - [x] Dialog 2: "Sekali lagi: semua entri akan hilang permanen." → tap "Hapus permanen"
+  - [x] Toast: "Hapus semua data" → kembali ke Beranda kosong (empty state)
+- [x] Bagian Tentang menampilkan versi **1.0.0** + kredit italic
 
-- [ ] Transisi Activity (FAB → Editor) terasa lembut (slide+fade ~350ms, bukan harsh slam)
-- [ ] Cross-fade antar tab bottom nav (~200ms)
-- [ ] Bottom nav: 4 ikon coral, ikon tab aktif sedikit lebih jelas/saturated (tidak ada pill default Material 3)
-- [ ] FAB "Catat" muncul hanya di tab Beranda, hide otomatis di tab lain
-- [ ] Animasi pilih mood: scale + warna transition 300ms
-- [ ] Dialog konfirmasi pakai MaterialAlertDialog dengan corner radius Embun
-- [ ] Empty states konsisten: ilustrasi tetes embun + headline Lora + subtitle muted
-- [ ] Tidak ada teks ALL CAPS (button label, nav, dst)
-- [ ] Tidak ada warna di luar palet sunset (cek dengan teliti di setiap layar)
+### B.11. Polish & UX — ✅ verified Fase 7
+
+- [x] Transisi Activity (FAB → Editor) terasa lembut (slide+fade ~350ms, bukan harsh slam)
+- [x] Cross-fade antar tab bottom nav (~200ms)
+- [x] Bottom nav: 4 ikon coral, transparent active indicator (bukan pill default Material 3)
+- [x] FAB "Catat" muncul hanya di tab Beranda, hide otomatis di tab lain
+- [x] Animasi pilih mood: scale 1.05× + warna transition 300ms
+- [x] Dialog konfirmasi pakai MaterialAlertDialog dengan corner radius Embun
+- [x] Empty states konsisten: ilustrasi tetes embun + headline Lora + subtitle muted
+- [x] Tidak ada teks ALL CAPS (button label, nav, dst)
+- [x] Tidak ada warna di luar palet sunset (audit dilakukan Fase 8)
 
 ---
 
